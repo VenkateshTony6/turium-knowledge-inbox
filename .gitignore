@@ -1,0 +1,6 @@
+node_modules/
+.pdfreader/
+.env*
+!.env.example
+data/
+dist/

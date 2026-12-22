@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background: #f7f7f1;
+  color: #183932;
+  font: 16px/1.5 system-ui;
+}
+main {
+  width: min(1100px, 92%);
+  margin: auto;
+  padding-bottom: 60px;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 1px solid #d6ded6;
+}
+b {
+  font-size: 25px;
+  letter-spacing: -1px;
+}
+i,
+span,
+a {
+  color: #087865;
+}
+small {
+  font-size: 12px;
+  color: #46655c;
+}
+header small,
+h2 small {
+  background: #dfefe6;
+  padding: 6px 12px;
+  border-radius: 30px;
+}
+h1 {
+  font: normal clamp(38px, 6vw, 64px) Georgia;
+  letter-spacing: -2px;
+  margin: 48px 0 0;
+}
+p {
+  color: #566863;
+  margin: 8px 0 22px;
+  white-space: pre-wrap;
+}
+h2 {
+  font-size: 20px;
+  margin: 26px 0 16px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 4fr 5fr;
+  gap: 26px;
+  align-items: start;
+  margin-top: 36px;
+}
+form,
+section,
+article {
+  border: 1px solid #d8e1da;
+  border-radius: 16px;
+  padding: 20px;
+  background: white;
+  overflow-wrap: anywhere;
+}
+section {
+  background: #eaf1e9;
+  padding: 26px;
+}
+section h2 {
+  margin-top: 0;
+}
+section p {
+  margin: 18px 0 0;
+}
+article {
+  margin: 10px 0;
+}
+article p {
+  font-size: 14px;
+  margin: 8px 0;
+}
+textarea {
+  width: 100%;
+  resize: vertical;
+  min-height: 105px;
+  border: none;
+  padding: 10px 0;
+  font: inherit;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 9px;
+  background: #096c59;
+  color: white;
+  font: bold 14px system-ui;
+  padding: 11px 18px;
+}
+button:disabled {
+  opacity: 0.58;
+  cursor: default;
+}
+.tabs button {
+  background: white;
+  color: #476159;
+}
+.tabs button[aria-pressed="true"] {
+  background: #e2f1e9;
+  color: #096c59;
+}
+form > button {
+  display: block;
+  margin-left: auto;
+}
+button:enabled:hover {
+  filter: brightness(0.91);
+}
+[role="alert"] {
+  color: #973e23;
+}
+@media (max-width: 760px) {
+  .grid {
+    display: flex;
+    flex-direction: column;
+  }
+  .grid > *,
+  .grid > div > form {
+    width: 100%;
+  }
+  .grid > div {
+    display: contents;
+  }
+  section {
+    order: 1;
+  }
+  h2,
+  article,
+  .grid > div > p {
+    order: 2;
+    margin: 0;
+  }
+  .grid {
+    gap: 14px;
+  }
+  section {
+    padding: 16px;
+  }
+}

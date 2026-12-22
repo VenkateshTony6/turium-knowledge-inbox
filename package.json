@@ -1,0 +1,22 @@
+{
+  "name": "knowledge-inbox",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "start": "node server/start.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "cheerio": "1.0.0",
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "ipaddr.js": "^2.2.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3",
+    "vite": "^6.4.1"
+  }
+}
